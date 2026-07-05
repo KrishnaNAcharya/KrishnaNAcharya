@@ -239,7 +239,7 @@ bruv why are you still here lmfao<br>
 ---
 
 👨‍💻 **Know more about me here:**
-https://krishnanacharya.me
+https://krishnanacharya.tech
 
 📫 **Reach me at:**
 [knacharyakavoor@gmail.com](mailto:knacharyakavoor@gmail.com)

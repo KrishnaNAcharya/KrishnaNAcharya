@@ -5,8 +5,7 @@
 <br>
 
 idk what to write here<br>
-and i dont want to throw ai slop here<br>
-so you get THIS instead<br>
+so you get THIS slop instead<br>
 you clicked<br>
 you did this to yourself<br>
 ggs<br>

@@ -244,7 +244,7 @@ https://krishnanacharya.tech
 [knacharyakavoor@gmail.com](mailto:knacharyakavoor@gmail.com)
 
 📄 **Resume:**
-[View My Resume](https://drive.google.com/file/d/1UJA87j1UvrIHv7-fGhpSxzObj2iFHUUd/view?usp=sharing)
+[View My Resume](https://drive.google.com/file/d/1Bc_4K2VqPVEkbq913JrijjUfd7-SwRz-/view?usp=sharing)
 *(deprecated, busy eating hampters)*
 
 ---
